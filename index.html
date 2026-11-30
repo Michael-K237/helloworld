@@ -3,22 +3,51 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hello World</title>
+  <title>Hello, World! — around the globe</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main class="card">
-    <h1 id="greeting">Hello, World!</h1>
-    <p class="sub">Welcome to my first web page.</p>
-    <form id="name-form" autocomplete="off">
-      <label for="name">Your name</label>
-      <div class="row">
-        <input id="name" name="name" type="text" placeholder="e.g. Ada" maxlength="40">
-        <button type="submit">Greet me</button>
+  <header class="top">
+    <span class="brand">👋 Hello World Explorer</span>
+    <button id="theme-toggle" class="ghost" type="button" aria-label="Toggle colour theme">🌓</button>
+  </header>
+
+  <main>
+    <section class="hero" aria-live="polite">
+      <p class="eyebrow" id="hero-lang">English</p>
+      <h1 id="hero-text" lang="en-US"></h1>
+      <div class="hero-actions">
+        <button id="hero-speak" type="button">🔊 Say it</button>
+        <button id="hero-next" class="ghost" type="button">Next ›</button>
       </div>
-    </form>
-    <p class="time" id="time"></p>
+    </section>
+
+    <nav class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" aria-controls="panel-explore" id="tab-explore">Explore</button>
+      <button role="tab" aria-selected="false" aria-controls="panel-quiz" id="tab-quiz">Quiz</button>
+    </nav>
+
+    <section id="panel-explore" role="tabpanel" aria-labelledby="tab-explore">
+      <input id="search" type="search" placeholder="Filter languages…" aria-label="Filter languages">
+      <ul id="grid" class="grid"></ul>
+      <p class="hint">Click a card to hear it. Explored <strong id="seen-count">0</strong> / <span id="total-count">0</span> — find them all for a surprise.</p>
+    </section>
+
+    <section id="panel-quiz" role="tabpanel" aria-labelledby="tab-quiz" hidden>
+      <div class="scoreboard">
+        <span>Score <strong id="score">0</strong></span>
+        <span>Streak <strong id="streak">0</strong></span>
+        <span>Best <strong id="best">0</strong></span>
+      </div>
+      <p class="quiz-q">Which language is this?</p>
+      <p id="quiz-text" class="quiz-text"></p>
+      <div id="options" class="options"></div>
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+    </section>
   </main>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <script src="js/greetings.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
