@@ -1,0 +1,27 @@
+// "Hello, World!" in many languages. `lang` is a BCP 47 tag used for speech.
+window.GREETINGS = [
+  { language: "English",    lang: "en-US", text: "Hello, World!" },
+  { language: "Spanish",    lang: "es-ES", text: "¡Hola, Mundo!" },
+  { language: "French",     lang: "fr-FR", text: "Bonjour le monde !" },
+  { language: "German",     lang: "de-DE", text: "Hallo, Welt!" },
+  { language: "Italian",    lang: "it-IT", text: "Ciao, mondo!" },
+  { language: "Portuguese", lang: "pt-BR", text: "Olá, Mundo!" },
+  { language: "Dutch",      lang: "nl-NL", text: "Hallo, wereld!" },
+  { language: "Swedish",    lang: "sv-SE", text: "Hej, världen!" },
+  { language: "Polish",     lang: "pl-PL", text: "Witaj, świecie!" },
+  { language: "Turkish",    lang: "tr-TR", text: "Merhaba, Dünya!" },
+  { language: "Russian",    lang: "ru-RU", text: "Привет, мир!" },
+  { language: "Ukrainian",  lang: "uk-UA", text: "Привіт, світе!" },
+  { language: "Greek",      lang: "el-GR", text: "Γεια σου, κόσμε!" },
+  { language: "Arabic",     lang: "ar-SA", text: "مرحبا بالعالم!", rtl: true },
+  { language: "Hebrew",     lang: "he-IL", text: "שלום, עולם!", rtl: true },
+  { language: "Hindi",      lang: "hi-IN", text: "नमस्ते दुनिया!" },
+  { language: "Bengali",    lang: "bn-IN", text: "ওহে বিশ্ব!" },
+  { language: "Thai",       lang: "th-TH", text: "สวัสดีชาวโลก!" },
+  { language: "Vietnamese", lang: "vi-VN", text: "Xin chào thế giới!" },
+  { language: "Indonesian", lang: "id-ID", text: "Halo, Dunia!" },
+  { language: "Swahili",    lang: "sw-KE", text: "Habari, Dunia!" },
+  { language: "Chinese",    lang: "zh-CN", text: "你好，世界！" },
+  { language: "Japanese",   lang: "ja-JP", text: "こんにちは、世界！" },
+  { language: "Korean",     lang: "ko-KR", text: "안녕하세요, 세계!" }
+];
